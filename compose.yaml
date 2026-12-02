@@ -1,0 +1,55 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: agentproof
+      POSTGRES_DB: agentproof
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run setup_local.py first}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U agentproof -d agentproof"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  api:
+    build: .
+    image: agentproof-local:1.0
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://agentproof:${POSTGRES_PASSWORD}@db:5432/agentproof
+      STORAGE_DIR: /data
+      ASR_PYTHON: /usr/local/bin/python
+      HF_HOME: /data/models
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - media:/data
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  worker:
+    image: agentproof-local:1.0
+    build: .
+    command: ["python", "-m", "agentproof.worker"]
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://agentproof:${POSTGRES_PASSWORD}@db:5432/agentproof
+      STORAGE_DIR: /data
+      ASR_PYTHON: /usr/local/bin/python
+      HF_HOME: /data/models
+    volumes:
+      - media:/data
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  pgdata:
+  media:

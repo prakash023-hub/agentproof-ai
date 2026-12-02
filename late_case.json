@@ -1,0 +1,16 @@
+{
+  "source_video": "/Users/prakashrajk/ccn-check/late_text_test.mp4",
+  "source_sha256": "5b97c578f1e17c044951a3523ad2bdc0dee7d656b01049ff9877a8a36b5f71b9",
+  "narration_windows": [
+    [
+      12.006168,
+      13.108617
+    ]
+  ],
+  "narration_start": 12.006168,
+  "narration_end": 13.108617,
+  "text_start": 15.0,
+  "text_end": 18.0,
+  "expected_text": "May cause dizziness",
+  "observed_text": "May cause dizziness"
+}

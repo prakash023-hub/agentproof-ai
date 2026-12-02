@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0",
+  "scope": "Caption wording and estimated speech timing",
+  "source_sha256": "5b97c578f1e17c044951a3523ad2bdc0dee7d656b01049ff9877a8a36b5f71b9",
+  "source_binding": "recorded_hashes_match",
+  "status": "needs_review",
+  "comparison": {
+    "speech_start_sec": 11.66,
+    "speech_end_sec": 12.94,
+    "caption_start_sec": 15.0,
+    "caption_end_sec": 18.0,
+    "start_difference_sec": 3.34,
+    "estimated_coverage_percent": 0.0
+  },
+  "findings": [
+    {
+      "id": "finding-001",
+      "check": "speech_timing_review",
+      "result": "needs_review",
+      "description": "Automatic speech timing has not been validated.",
+      "evidence": {
+        "reported_review_status": "unreviewed",
+        "timing_method": "Whisper estimated word timestamps"
+      }
+    },
+    {
+      "id": "finding-002",
+      "check": "caption_timing",
+      "result": "needs_review",
+      "description": "Caption does not cover the entire estimated speech interval.",
+      "evidence": {
+        "speech_start_sec": 11.66,
+        "speech_end_sec": 12.94,
+        "caption_start_sec": 15.0,
+        "caption_end_sec": 18.0,
+        "start_difference_sec": 3.34,
+        "estimated_coverage_percent": 0.0
+      }
+    },
+    {
+      "id": "finding-003",
+      "check": "caption_wording",
+      "result": "match",
+      "description": "Comparison of expected text with recorded OCR text.",
+      "evidence": {
+        "expected_text": "May cause dizziness",
+        "observed_text": "May cause dizziness"
+      }
+    },
+    {
+      "id": "layout-001",
+      "check": "caption_layout",
+      "result": "needs_review",
+      "description": "Single-frame text geometry collected. Readability and contrast have not been assessed.",
+      "evidence": {
+        "requested_frame_time_sec": 16.0,
+        "bounding_box": {
+          "left": 300,
+          "top": 445,
+          "width": 362,
+          "height": 39
+        },
+        "bottom_margin_px": 56,
+        "frame_sha256": "33d1ce84bd33a5e5b10d4049e1b731088261719d4a14c3db1a7698eb632cc3e9"
+      }
+    },
+    {
+      "id": "contrast-001",
+      "check": "caption_contrast",
+      "result": "needs_review",
+      "description": "Single-frame heuristic contrast estimate. No readability or regulatory verdict assigned.",
+      "evidence": {
+        "estimated_contrast_ratio": 17.921952697319163,
+        "method": "Modal-color neighborhood and 95th-percentile crop luminance",
+        "frame_sha256": "33d1ce84bd33a5e5b10d4049e1b731088261719d4a14c3db1a7698eb632cc3e9",
+        "requested_frame_time_sec": 16.0
+      }
+    }
+  ],
+  "caption_evidence": {
+    "source_video": "/Users/prakashrajk/ccn-check/late_text_test.mp4",
+    "source_sha256": "5b97c578f1e17c044951a3523ad2bdc0dee7d656b01049ff9877a8a36b5f71b9",
+    "narration_windows": [
+      [
+        12.006168,
+        13.108617
+      ]
+    ],
+    "narration_start": 12.006168,
+    "narration_end": 13.108617,
+    "text_start": 15.0,
+    "text_end": 18.0,
+    "expected_text": "May cause dizziness",
+    "observed_text": "May cause dizziness"
+  },
+  "speech_evidence": {
+    "schema_version": "1.0",
+    "source_video": "/Users/prakashrajk/ccn-check/late_text_test.mp4",
+    "model": "base.en",
+    "language": "en",
+    "timing_method": "Whisper estimated word timestamps",
+    "review_status": "unreviewed",
+    "segments": [
+      {
+        "start_sec": 11.66,
+        "end_sec": 12.94,
+        "text": "may cause dizziness.",
+        "words": [
+          {
+            "start_sec": 11.66,
+            "end_sec": 12.14,
+            "text": "may",
+            "probability": 0.31617629528045654
+          },
+          {
+            "start_sec": 12.14,
+            "end_sec": 12.4,
+            "text": "cause",
+            "probability": 0.9908232688903809
+          },
+          {
+            "start_sec": 12.4,
+            "end_sec": 12.94,
+            "text": "dizziness.",
+            "probability": 0.8601438403129578
+          }
+        ]
+      }
+    ],
+    "source_sha256": "5b97c578f1e17c044951a3523ad2bdc0dee7d656b01049ff9877a8a36b5f71b9"
+  },
+  "assessment_coverage": {
+    "caption_wording": "comparison_available",
+    "speech_caption_timing": "unreviewed_estimate_available",
+    "caption_layout": "single_frame_measurements_available",
+    "caption_contrast": "single_frame_heuristic_available",
+    "speech_timing_accuracy": "not_validated",
+    "consumer_language_understandability": "not_assessed",
+    "audio_volume_articulation_and_pacing": "not_assessed",
+    "visual_and_audio_distractions": "not_assessed",
+    "overall_readability": "not_assessed",
+    "overall_regulatory_compliance": "not_determined"
+  },
+  "layout_evidence": {
+    "schema_version": "1.0",
+    "scope": "All detected words in one image",
+    "tsv_sha256": "7d2ccfd9e1f3cda4f65f1778d4a3466527b5db20af601a9ae08ac75bdcb2c3a0",
+    "review_status": "unreviewed",
+    "image_width": 960,
+    "image_height": 540,
+    "detected_text": "May cause dizziness",
+    "bounding_box": {
+      "left": 300,
+      "top": 445,
+      "width": 362,
+      "height": 39
+    },
+    "bottom_margin_px": 56,
+    "words": [
+      {
+        "text": "May",
+        "left": 300,
+        "top": 447,
+        "width": 72,
+        "height": 37,
+        "ocr_confidence": 96.564644
+      },
+      {
+        "text": "cause",
+        "left": 383,
+        "top": 453,
+        "width": 104,
+        "height": 23,
+        "ocr_confidence": 96.109093
+      },
+      {
+        "text": "dizziness",
+        "left": 499,
+        "top": 445,
+        "width": 163,
+        "height": 31,
+        "ocr_confidence": 96.109093
+      }
+    ],
+    "limitations": [
+      "Word boxes measure detected glyphs, not font size.",
+      "OCR confidence does not establish readability.",
+      "This TSV alone does not verify the source video or timestamp."
+    ],
+    "source_video": "/Users/prakashrajk/ccn-check/late_text_test.mp4",
+    "source_sha256": "5b97c578f1e17c044951a3523ad2bdc0dee7d656b01049ff9877a8a36b5f71b9",
+    "requested_frame_time_sec": 16.0,
+    "frame_sha256": "33d1ce84bd33a5e5b10d4049e1b731088261719d4a14c3db1a7698eb632cc3e9"
+  },
+  "contrast_evidence": {
+    "schema_version": "1.0",
+    "source_sha256": "5b97c578f1e17c044951a3523ad2bdc0dee7d656b01049ff9877a8a36b5f71b9",
+    "frame_sha256": "33d1ce84bd33a5e5b10d4049e1b731088261719d4a14c3db1a7698eb632cc3e9",
+    "requested_frame_time_sec": 16.0,
+    "method": "Modal-color neighborhood and 95th-percentile crop luminance",
+    "background_channel_tolerance": 8,
+    "assumption": "Light text on a uniform dark background",
+    "background_rgb": [
+      16,
+      23,
+      32
+    ],
+    "dominant_background_fraction": 0.7131321716957076,
+    "estimated_contrast_ratio": 17.921952697319163,
+    "review_status": "unreviewed",
+    "limitations": [
+      "Heuristic estimate for this controlled single frame.",
+      "Foreground pixels are not independently segmented.",
+      "Not validated for dark text or complex backgrounds.",
+      "No regulatory compliance verdict is assigned."
+    ]
+  }
+}

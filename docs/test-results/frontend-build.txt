@@ -1,0 +1,15 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentproof-web@1.0.0 build
+> vite build
+
+vite v8.0.3 building client environment for production...
+[2K
+transforming...✓ 16 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.41 kB │ gzip:  0.30 kB
+dist/assets/index-DjC3fw4O.css    5.60 kB │ gzip:  1.97 kB
+dist/assets/index-D7ZVmbet.js   235.30 kB │ gzip: 73.35 kB
+
+✓ built in 129ms

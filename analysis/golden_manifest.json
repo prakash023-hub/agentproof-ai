@@ -1,0 +1,24 @@
+{
+  "caption": "May cause dizziness",
+  "notes": "Intervals are half-open seconds. Smoke labels describe the existing demo clips. Synthetic audio is a tone with exact fixture boundaries. Expected results are checked against ground truth.",
+  "cases": [
+    {"id":"smoke-aligned","video":"aligned_text_test.mp4","audio":[12.006168,13.108617],"captions":[[12,14]],"expected":{"verdict":"pass","coverage":100.0}},
+    {"id":"smoke-late","video":"late_text_test.mp4","audio":[12.006168,13.108617],"captions":[[15,18]],"expected":{"verdict":"needs_review","coverage":0.0}},
+    {"id":"exact-full","kind":"json","audio":[12,16],"captions":[[12,16]],"expected":{"verdict":"pass","coverage":100.0}},
+    {"id":"exact-partial-late","kind":"json","audio":[12,16],"captions":[[13,16]],"expected":{"verdict":"needs_review","coverage":75.0,"message":"second late"}},
+    {"id":"exact-partial-early-end","kind":"json","audio":[12,16],"captions":[[12,14]],"expected":{"verdict":"needs_review","coverage":50.0,"message":"before narration ends"}},
+    {"id":"exact-zero","kind":"json","audio":[12,16],"captions":[[16,17]],"expected":{"verdict":"needs_review","coverage":0.0,"message":"appears after narration has finished"}},
+    {"id":"exact-wrong-wording","kind":"json","audio":[12,16],"captions":[[12,16]],"observed":"May cause nausea","expected":{"verdict":"needs_review","coverage":100.0}},
+    {"id":"synthetic-full","audio":[12.25,13.75],"captions":[[12,14]],"expected":{"verdict":"pass","coverage":100.0}},
+    {"id":"synthetic-partial","audio":[12.5,14.5],"captions":[[13,14]],"expected":{"verdict":"needs_review","coverage":50.0}},
+    {"id":"missing-caption","audio":[12.25,13.75],"captions":[],"expected":{"verdict":"scan_error","message":"No matching caption found"}},
+    {"id":"caption-gap","audio":[12.25,14.75],"captions":[[12,13],[14,15]],"expected":{"verdict":"scan_error","message":"Matching caption samples have a gap"}},
+    {"id":"left-edge","audio":[12.25,13.75],"captions":[[10,14]],"expected":{"verdict":"pass","coverage":100.0}},
+    {"id":"right-edge","audio":[15.25,16.75],"captions":[[15,19]],"expected":{"verdict":"pass","coverage":100.0}},
+    {"id":"short-video","duration":12,"audio":[9.25,10.75],"captions":[],"expected":{"verdict":"scan_error","message":"No matching caption found"}},
+    {"id":"missing-after-success","kind":"stale","setup":"synthetic-full","expected":{"verdict":"scan_error","message":"missing.mp4: ffmpeg failed during audio analysis","stale_report":false}},
+    {"id":"between-samples-end","audio":[12.25,13.75],"captions":[[12,13.25]],"expected":{"verdict":"needs_review","coverage":66.7}},
+    {"id":"video-start-caption","duration":20,"audio":[12.25,13.75],"captions":[[0,14]],"expected":{"verdict":"scan_error","message":"A caption boundary falls outside the sampled window"}},
+    {"id":"video-end-caption","duration":20,"audio":[15.25,16.75],"captions":[[15,20]],"expected":{"verdict":"scan_error","message":"A caption boundary falls outside the sampled window"}}
+  ]
+}

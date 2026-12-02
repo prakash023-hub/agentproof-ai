@@ -1,0 +1,29 @@
+.env
+.venv*/
+__pycache__/
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+storage/
+runs/
+*.approval.json
+*.zip
+
+# Generated local release reports
+release-reports/
+
+# Private settings and local files
+.env
+.env.*
+!.env.example
+.update-backups/
+.venv*/
+node_modules/
+__pycache__/
+.pytest_cache/
+storage/
+runs/
+release-reports/
+.DS_Store
+band_test_copy.png

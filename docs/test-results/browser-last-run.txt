@@ -1,0 +1,1 @@
+PASS browser upload -> evidence import -> deterministic agent -> plan -> render/verify -> test-only approval -> ZIP download; desktop/mobile; no page errors.

@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "decision": "approved",
+  "scope": "Synthetic legacy-format record for rejection tests only",
+  "reviewer": "CONTROLLED TEST FIXTURE - NOT A HUMAN APPROVAL",
+  "approved_at": "2000-01-01T00:00:00+00:00",
+  "files": {
+    "source": {
+      "path": "late_text_test.mp4",
+      "sha256": "5b97c578f1e17c044951a3523ad2bdc0dee7d656b01049ff9877a8a36b5f71b9"
+    },
+    "plan": {
+      "path": "repair_plan_example.json",
+      "sha256": "bb612e435415627f643990ad526b15a502fa5171cf94699581a82abd5157dcdd"
+    },
+    "preview": {
+      "path": "repair_preview_v3.mp4",
+      "sha256": "aefa2f45e81cc8764001dbd6bf332d7d280b38796861de512f54223b98972c7b"
+    }
+  },
+  "verification_report_sha256": "5ed2d30cdb6f3591768e7746938172333a49802ab6f58d28a1bfc3217d092a1e",
+  "verification": {
+    "scope": "Controlled caption-overlay demo",
+    "original": "late_text_test.mp4",
+    "preview": "repair_preview_v3.mp4",
+    "timing_matches": true,
+    "original_timing": {
+      "video": {
+        "start_time": 0.0,
+        "duration": 25.0
+      },
+      "audio": {
+        "start_time": 0.0,
+        "duration": 25.0
+      }
+    },
+    "preview_timing": {
+      "video": {
+        "start_time": 0.0,
+        "duration": 25.0
+      },
+      "audio": {
+        "start_time": 0.0,
+        "duration": 25.0
+      }
+    },
+    "audio_samples_identical": true,
+    "original_audio_sha256": "0a0815a4b04dbcbca566e89af770b3b7f83fe84c4f53625fd72cd69707b91d4e",
+    "preview_audio_sha256": "0a0815a4b04dbcbca566e89af770b3b7f83fe84c4f53625fd72cd69707b91d4e",
+    "frame_checks": [
+      {
+        "second": 12.5,
+        "expected_match": true,
+        "observed_text": "may cause dizziness",
+        "passed": true
+      },
+      {
+        "second": 13.0,
+        "expected_match": true,
+        "observed_text": "may cause dizziness",
+        "passed": true
+      },
+      {
+        "second": 13.5,
+        "expected_match": true,
+        "observed_text": "may cause dizziness",
+        "passed": true
+      }
+    ],
+    "passed": true,
+    "outside_frame_checks": [
+      {
+        "second": 6.0,
+        "mean_absolute_pixel_error": 0.0,
+        "threshold": 2.0,
+        "passed": true
+      },
+      {
+        "second": 19.5,
+        "mean_absolute_pixel_error": 0.0,
+        "threshold": 2.0,
+        "passed": true
+      }
+    ]
+  }
+}

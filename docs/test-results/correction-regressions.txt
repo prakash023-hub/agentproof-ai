@@ -1,0 +1,18 @@
+test_between_sample_gap_rejected (__main__.MediaCorrectionTests.test_between_sample_gap_rejected) ... ok
+test_good_and_early_disappearing_caption (__main__.MediaCorrectionTests.test_good_and_early_disappearing_caption) ... ok
+test_altered_verification_export_rejected (__main__.ReviewCorrectionTests.test_altered_verification_export_rejected) ... ok
+test_changed_coverage (__main__.ReviewCorrectionTests.test_changed_coverage) ... ok
+test_changed_finding (__main__.ReviewCorrectionTests.test_changed_finding) ... ok
+test_invalid_contrast (__main__.ReviewCorrectionTests.test_invalid_contrast) ... ok
+test_invalid_hash_renderer_creates_no_output (__main__.ReviewCorrectionTests.test_invalid_hash_renderer_creates_no_output) ... ok
+test_invalid_layout (__main__.ReviewCorrectionTests.test_invalid_layout) ... ok
+test_invalid_windows (__main__.ReviewCorrectionTests.test_invalid_windows) ... ok
+test_negative_speech (__main__.ReviewCorrectionTests.test_negative_speech) ... ok
+test_review_plan_requires_hash (__main__.ReviewCorrectionTests.test_review_plan_requires_hash) ... ok
+test_valid_review (__main__.ReviewCorrectionTests.test_valid_review) ... ok
+test_wrong_source_hash (__main__.ReviewCorrectionTests.test_wrong_source_hash) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 25.340s
+
+OK

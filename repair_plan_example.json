@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "source_video": "late_text_test.mp4",
+  "status": "proposed",
+  "findings": [
+    {
+      "id": "finding-001",
+      "check": "caption_timing",
+      "result": "needs_review",
+      "evidence": {
+        "sound_start_sec": 12.006168,
+        "sound_end_sec": 13.108617,
+        "caption_start_sec": 15.0,
+        "caption_end_sec": 18.0
+      },
+      "description": "The expected caption appears after the detected sound ends."
+    }
+  ],
+  "repairs": [
+    {
+      "id": "repair-001",
+      "finding_id": "finding-001",
+      "operation": "add_caption_overlay",
+      "start_sec": 12.0,
+      "end_sec": 14.0,
+      "text": "May cause dizziness",
+      "placement": "bottom",
+      "style": "white_on_black"
+    }
+  ]
+}

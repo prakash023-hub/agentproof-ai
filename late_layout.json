@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "scope": "All detected words in one image",
+  "tsv_sha256": "7d2ccfd9e1f3cda4f65f1778d4a3466527b5db20af601a9ae08ac75bdcb2c3a0",
+  "review_status": "unreviewed",
+  "image_width": 960,
+  "image_height": 540,
+  "detected_text": "May cause dizziness",
+  "bounding_box": {
+    "left": 300,
+    "top": 445,
+    "width": 362,
+    "height": 39
+  },
+  "bottom_margin_px": 56,
+  "words": [
+    {
+      "text": "May",
+      "left": 300,
+      "top": 447,
+      "width": 72,
+      "height": 37,
+      "ocr_confidence": 96.564644
+    },
+    {
+      "text": "cause",
+      "left": 383,
+      "top": 453,
+      "width": 104,
+      "height": 23,
+      "ocr_confidence": 96.109093
+    },
+    {
+      "text": "dizziness",
+      "left": 499,
+      "top": 445,
+      "width": 163,
+      "height": 31,
+      "ocr_confidence": 96.109093
+    }
+  ],
+  "limitations": [
+    "Word boxes measure detected glyphs, not font size.",
+    "OCR confidence does not establish readability.",
+    "This TSV alone does not verify the source video or timestamp."
+  ],
+  "source_video": "/Users/prakashrajk/ccn-check/late_text_test.mp4",
+  "source_sha256": "5b97c578f1e17c044951a3523ad2bdc0dee7d656b01049ff9877a8a36b5f71b9",
+  "requested_frame_time_sec": 16.0,
+  "frame_sha256": "33d1ce84bd33a5e5b10d4049e1b731088261719d4a14c3db1a7698eb632cc3e9"
+}

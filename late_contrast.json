@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "source_sha256": "5b97c578f1e17c044951a3523ad2bdc0dee7d656b01049ff9877a8a36b5f71b9",
+  "frame_sha256": "33d1ce84bd33a5e5b10d4049e1b731088261719d4a14c3db1a7698eb632cc3e9",
+  "requested_frame_time_sec": 16.0,
+  "method": "Modal-color neighborhood and 95th-percentile crop luminance",
+  "background_channel_tolerance": 8,
+  "assumption": "Light text on a uniform dark background",
+  "background_rgb": [
+    16,
+    23,
+    32
+  ],
+  "dominant_background_fraction": 0.7131321716957076,
+  "estimated_contrast_ratio": 17.921952697319163,
+  "review_status": "unreviewed",
+  "limitations": [
+    "Heuristic estimate for this controlled single frame.",
+    "Foreground pixels are not independently segmented.",
+    "Not validated for dark text or complex backgrounds.",
+    "No regulatory compliance verdict is assigned."
+  ]
+}

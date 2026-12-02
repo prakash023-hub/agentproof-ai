@@ -1,0 +1,242 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Scaffold verify_release.py with data models and CLI skeleton": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093261
+      },
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220104176
+      },
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220420242
+      }
+    ],
+    "2.1 Implement `build_sandbox()` context manager": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093373
+      },
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220427303
+      },
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220736850
+      }
+    ],
+    "2.2 Implement `sandbox_env()` allowlist environment constructor": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093436
+      },
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220427363
+      },
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220875584
+      }
+    ],
+    "2.3 Implement subprocess launchers for API and real worker": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093499
+      },
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220427405
+      },
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796221160964
+      }
+    ],
+    "3.1 Implement the `evidence-freshness` required check": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093537
+      },
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796221166406
+      },
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796221408126
+      }
+    ],
+    "4.1 Implement the positive-path driver": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093569
+      },
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796221412542
+      }
+    ],
+    "5.1 Implement `negative-integrity-hash`": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093602
+      }
+    ],
+    "5.2 Implement `negative-integrity-stored`": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093636
+      }
+    ],
+    "5.3 Implement `negative-integrity-source`": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093670
+      }
+    ],
+    "5.4 Implement `negative-worker-source-failure` (queue-then-replace ordering)": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093715
+      }
+    ],
+    "5.5 Implement `negative-approval-guard`": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093742
+      }
+    ],
+    "5.6 Implement fresh-record bookkeeping": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093780
+      }
+    ],
+    "6.1 Implement `cli-negative-preview-decode`": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093808
+      }
+    ],
+    "6.2 Implement `cli-negative-preview-content`": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093843
+      }
+    ],
+    "7.1 Implement suite checks under isolated env": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093874
+      }
+    ],
+    "7.2 Implement optional browser e2e check": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093914
+      }
+    ],
+    "8.1 Implement `collect_environment_versions()`": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093943
+      }
+    ],
+    "8.2 Implement the secret scrubber": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220093975
+      }
+    ],
+    "8.3 Implement `write_report()`": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220094009
+      }
+    ],
+    "9.1 Implement `run_checks()` orchestration": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220094043
+      }
+    ],
+    "10. Checkpoint - Full harness verification run": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220094087
+      }
+    ],
+    "11.1 Add `make verify-release` target": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220094125
+      }
+    ],
+    "11.2 Document the entry point in docs/OPERATIONS.md": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220094159
+      }
+    ],
+    "12. Final checkpoint - Complete verification": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796220094192
+      }
+    ],
+    "2. Sandbox builder and clean environment construction": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796221161005
+      }
+    ],
+    "3. Evidence-freshness gate (fail-closed, no hash rewriting)": [
+      {
+        "executionId": "883ce52c-10f1-4167-8237-34f1de1f676f",
+        "chatSessionId": "sess_4853ea56-23ac-4ff1-9e92-16c52fe56f85",
+        "timestamp": 1796221408221
+      }
+    ]
+  }
+}

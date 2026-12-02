@@ -1,0 +1,7 @@
+{
+  "narration_windows": [[12, 14], [16, 18]],
+  "text_start": 12,
+  "text_end": 17,
+  "expected_text": "May cause dizziness",
+  "observed_text": "May cause dizziness"
+}

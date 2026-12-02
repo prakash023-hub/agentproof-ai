@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "source_video": "/Users/prakashrajk/ccn-check/late_text_test.mp4",
+  "model": "base.en",
+  "language": "en",
+  "timing_method": "Whisper estimated word timestamps",
+  "review_status": "unreviewed",
+  "segments": [
+    {
+      "start_sec": 11.66,
+      "end_sec": 12.94,
+      "text": "may cause dizziness.",
+      "words": [
+        {
+          "start_sec": 11.66,
+          "end_sec": 12.14,
+          "text": "may",
+          "probability": 0.31617629528045654
+        },
+        {
+          "start_sec": 12.14,
+          "end_sec": 12.4,
+          "text": "cause",
+          "probability": 0.9908232688903809
+        },
+        {
+          "start_sec": 12.4,
+          "end_sec": 12.94,
+          "text": "dizziness.",
+          "probability": 0.8601438403129578
+        }
+      ]
+    }
+  ],
+  "source_sha256": "5b97c578f1e17c044951a3523ad2bdc0dee7d656b01049ff9877a8a36b5f71b9"
+}
