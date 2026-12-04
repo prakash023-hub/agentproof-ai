@@ -29,6 +29,6 @@ The seeded case imports saved evidence linked to the source file. It does not ru
 
 ## What Kiro contributed
 
-This repository contains the [Kiro release-verification spec](.kiro/specs/release-verification). It separates the product from its release checks. For example, its evidence-freshness requirement says to stop when a fixture's bytes no longer match the recorded SHA-256, rather than silently update the recorded hash. It also specifies isolated test storage and fresh credentials, separate from the real workspace. The repository's task file marks remaining work; the full verification harness is not represented as complete.
+This repository contains the [Kiro release-verification spec](.kiro/specs/release-verification). It separates the product from its release checks. For example, its evidence-freshness requirement says to stop when a fixture's bytes no longer match the recorded SHA-256, rather than silently update the recorded hash. It also specifies isolated test storage and fresh credentials, separate from the real workspace. The repository ships the runnable [release verification harness](verify_release.py). The Kiro task list is a development record, not a current implementation checklist.
 
 AgentProof extends the earlier CCN-Check caption timing and rendering work. The application adds a web review workflow with guided triage, worker-based rendering, preview verification, explicit approval, and export. ChatGPT/Codex assisted with implementation and demo preparation; the Kiro contribution described above is distinct.

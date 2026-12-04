@@ -30,8 +30,12 @@ def main():
         shutil.unpack_archive(ui_archive, frontend)
     if not (frontend / "dist/index.html").is_file():
         parser.exit(1, "Use the packaged test build, or run npm --prefix frontend ci and npm --prefix frontend run build first.\n")
-    with tempfile.TemporaryDirectory(prefix="agentproof-judge-") as workspace:
-        sandbox = Path(workspace)
+    # Resolve aliases such as /var and /tmp before starting the OCR tools.
+    temp_root = Path(tempfile.gettempdir()).resolve()
+    with tempfile.TemporaryDirectory(prefix="agentproof-judge-", dir=temp_root) as workspace:
+        sandbox = Path(workspace).resolve()
+        tool_temp = sandbox / "tmp"
+        tool_temp.mkdir()
         with socket.socket() as sock:
             sock.bind(("127.0.0.1", 0))
             port = sock.getsockname()[1]
@@ -39,7 +43,8 @@ def main():
         token = secrets.token_urlsafe(32)
         env = {k:v for k,v in os.environ.items() if k in {"PATH", "HOME", "SYSTEMROOT", "LANG"} or k.startswith("LC_")}
         env.update(APP_TOKEN=token, APP_URL=url, DATABASE_URL=f"sqlite:///{sandbox / 'review.sqlite3'}",
-                   STORAGE_DIR=str(sandbox / "media"), PYTHONDONTWRITEBYTECODE="1")
+                   STORAGE_DIR=str(sandbox / "media"), PYTHONDONTWRITEBYTECODE="1",
+                   TMPDIR=str(tool_temp), TEMP=str(tool_temp), TMP=str(tool_temp))
         opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
         children = []
         def launch(*args):
